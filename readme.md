@@ -1,2 +1,4 @@
 this is a read me file
-Today is sunny.
+this is another line on readme
+new journey S
+today
